@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        .dashboard {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px;
+        }
+        .dashboard-header {
+            background-color: #333;
+            color: #fff;
+            padding: 10px;
+            text-align: center;
+            width: 100%;
+        }
+        .dashboard-content {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+        .card {
+            background-color: #f7f7f7;
+            border: 1px solid #ddd;
+            margin: 10px;
+            padding: 20px;
+            width: 200px;
+        }
+        .card-header {
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="dashboard">
+        <div class="dashboard-header">
+            <h1>Dashboard</h1>
+        </div>
+        <div class="dashboard-content">
+            <div class="card">
+                <div class="card-header">Users</div>
+                <div class="card-content" id="users-count">0</div>
+            </div>
+            <div class="card">
+                <div class="card-header">Revenue</div>
+                <div class="card-content" id="revenue-amount">$0</div>
+            </div>
+            <div class="card">
+                <div class="card-header">Orders</div>
+                <div class="card-content" id="orders-count">0</div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Simulating data
+        let usersCount = 100;
+        let revenueAmount = 1000;
+        let ordersCount = 50;
+
+        // Updating dashboard data
+        document.getElementById('users-count').innerText = usersCount;
+        document.getElementById('revenue-amount').innerText = `$${revenueAmount}`;
+        document.getElementById('orders-count').innerText = ordersCount;
+    </script>
+</body>
+</html>
